@@ -7,7 +7,7 @@ $meta_description = "";
 
 
 <!-- =========================================================
-     GENE THERAPY FORUM 2027 - PARTICIPATION & REGISTRATION
+     AI and Automation for Drug Development CONFERENCE  2027 - PARTICIPATION & REGISTRATION
      Bootstrap 5 Compatible
      ========================================================= -->
 
@@ -16,7 +16,7 @@ $meta_description = "";
 
         <!-- Section Heading -->
         <div class="gtf-reg-heading text-center">
-            <span class="gtf-reg-eyebrow">GENE THERAPY FORUM 2027</span>
+            <span class="gtf-reg-eyebrow">AI and Automation for Drug Development CONFERENCE  2027</span>
             <h2>PARTICIPATION <span>FORMATS</span></h2>
             <p>Choose suitable options to get maximum benefits</p>
             <div class="gtf-reg-heading-line"></div>

@@ -12,7 +12,7 @@ $meta_description = "";
     <div class="kt-hero">
         <div class="container">
             <div class="kt-hero-content">
-                <span class="kt-eyebrow">AI AND LAB AUTOMATION CONFERENCE 2027</span>
+                <span class="kt-eyebrow">AI and Automation for Drug Development CONFERENCE 2027</span>
 
                 <h1>Key Topics</h1>
 

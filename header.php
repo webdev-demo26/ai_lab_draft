@@ -5,9 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>AI and Lab Automation Conference 2027 | Hong Kong</title>
+    <title>AI and Automation for Drug Development CONFERENCE  2027 | Hong Kong</title>
 
-    <meta name="description" content="Join the AI and Lab Automation Conference 2027 in Hong Kong, October 6-8, 2027, to explore artificial intelligence, laboratory robotics and advanced biological manufacturing.">
+    <meta name="description" content="Join the AI and Automation for Drug Development CONFERENCE  2027 in Hong Kong, October 6-8, 2027, to explore artificial intelligence, laboratory robotics and advanced biological manufacturing.">
 
     <!-- Bootstrap 5 -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -33,7 +33,7 @@
                     <i class="fa-solid fa-atom"></i>
                 </span>
                 <span>
-                    AI and Lab Automation
+                    AI and Automation for Drug Development 
                     <small>CONFERENCE 2027</small>
                 </span>
             </a>

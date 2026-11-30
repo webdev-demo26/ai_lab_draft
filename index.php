@@ -30,13 +30,13 @@ $meta_description = "";
 
                     <div class="hero-eyebrow">
                         <i class="fa-solid fa-atom"></i>
-                        International Scientific Conference
+                        International Scientific Conference on
                     </div>
 
                     <h1 class="hero-title">
-                        AI and Lab
-                        <span>Automation</span>
-                        Conference 2027
+                        AI and Automation for 
+                        <span>Drug Development</span>
+                         2027
                     </h1>
 
                     <div class="hero-details">
@@ -752,8 +752,7 @@ $meta_description = "";
 
                 <p>
                     Join researchers, engineers, biotechnology professionals,
-                    and technology innovators in Japan for the AI and Lab
-                    Automation Conference 2027, October 6-8, 2027.
+                    and technology innovators in Japan for the  AI and Automation for Drug Development Conference 2027, October 6-8, 2027.
                 </p>
             </div>
 

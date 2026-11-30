@@ -16,7 +16,7 @@ $meta_description = "";
         <div class="container position-relative">
             <div class="about-hero-content">
                 <span class="about-eyebrow">
-                    AI AND LAB AUTOMATION CONFERENCE 2027
+                     AI and Automation for Drug Development CONFERENCE 2027
                 </span>
 
                 <h1>About the Conference</h1>
@@ -54,7 +54,7 @@ $meta_description = "";
                     </h2>
 
                     <p>
-                        The AI and Lab Automation Conference 2027 will bring together
+                        The  AI and Automation for Drug Development Conference 2027 will bring together
                         researchers, scientists, engineers, biotechnology professionals,
                         pharmaceutical experts, and technology developers to explore the
                         rapidly evolving intersection of artificial intelligence,

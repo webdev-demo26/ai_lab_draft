@@ -37,7 +37,7 @@ $meta_description = "";
             <h1>Call for Abstracts</h1>
 
             <p class="gtf-hero-description">
-                AI & Lab 2027 conference invites practitioners
+                 AI and Automation for Drug Development 2027 conference invites practitioners
                 and scholars to contribute unique work.
             </p>
 
