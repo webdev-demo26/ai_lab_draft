@@ -257,7 +257,7 @@ img {
 .hero-title {
   margin: 0 0 22px;
   color: #fff;
-  font-size: clamp(2.8rem, 5.7vw, 5.1rem);
+  font-size: clamp(2.8rem, 5.7vw, 4.8rem);
   font-weight: 800;
   line-height: 1.03;
   letter-spacing: -2.8px;
