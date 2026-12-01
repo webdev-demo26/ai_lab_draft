@@ -12,7 +12,7 @@ $meta_description = "";
         <div class="container">
             <div class="hk-hero-content">
                 <span class="hk-eyebrow">
-                    AI AND LAB AUTOMATION CONFERENCE 2027
+                    AI AND Drug Development CONFERENCE 2027
                 </span>
 
                 <h1>Venue & General Information</h1>

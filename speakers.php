@@ -8,7 +8,7 @@ $meta_description = "";
 
 
 <!-- =====================================================
-     AI & Lab Automation  2027 - SPEAKERS SECTION
+     AI & Drug Development  2027 - SPEAKERS SECTION
      Bootstrap 5 Compatible | Responsive | 4 Cards
      ===================================================== -->
 
@@ -26,7 +26,7 @@ $meta_description = "";
 
             <p>
                 Connect with leading researchers, scientists, and industry
-                professionals shaping the future of AI & Lab Automation and
+                professionals shaping the future of AI & Drug Development and
                 biomedical innovation.
             </p>
         </div>
@@ -67,7 +67,7 @@ $meta_description = "";
                     </div>
 
                     <div class="gtf-speaker-info">
-                        <span class="gtf-speaker-role">AI & Lab Automation</span>
+                        <span class="gtf-speaker-role">AI & Drug Development</span>
                         <h3>Speaker Name One</h3>
                         <p class="gtf-speaker-designation">
                             Professor &amp; Research Scientist
@@ -212,7 +212,7 @@ $meta_description = "";
 
 <style>
 /* =====================================================
-   AI & Lab Automation  - SPEAKERS
+   AI & Drug Development  - SPEAKERS
    Bootstrap 5 Compatible
    ===================================================== */
 

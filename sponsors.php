@@ -7,7 +7,7 @@ $meta_description = "";
 
 
 <!-- =========================================================
-     AI & Lab Automation - SPONSORS & EXHIBITORS
+     AI & Drug Development - SPONSORS & EXHIBITORS
      Bootstrap 5 Compatible | No Images
      ========================================================= -->
 
@@ -36,7 +36,7 @@ $meta_description = "";
 
             <p>
                 Join as a sponsor and be recognized as a leader in the
-                global innovation community in AI & Lab Automation
+                global innovation community in AI & Drug Development
             </p>
 
             <div class="gtf-sponsor-hero-actions">
@@ -96,7 +96,7 @@ $meta_description = "";
                 <h2>Sponsorship Opportunities</h2>
                 <p>
                     Join as a sponsor and be recognized as a leader in the
-                    global innovation community in AI & Lab Automation
+                    global innovation community in AI & Drug Development
                 </p>
             </div>
 
@@ -255,7 +255,7 @@ $meta_description = "";
                 </div>
 
                 <p class="gtf-exhibition-description">
-                    AI & Lab Automation 2027 is an exciting opportunity to
+                    AI & Drug Development 2027 is an exciting opportunity to
                     showcase to a broader international audience any new
                     technology and new products from, and/or the service/s
                     your industry or company may offer. As an exhibitor,
@@ -365,7 +365,7 @@ $meta_description = "";
 
             <div class="gtf-marketing-intro">
                 <p>
-                    AI & Lab Automation 2027 offers various marketing and
+                    AI & Drug Development 2027 offers various marketing and
                     promotional opportunities for corporate companies.
                     MPOs are an effective way to raise your company's
                     visibility, effectively get your message and brand out
@@ -667,7 +667,7 @@ $meta_description = "";
 
 <style>
 /* =========================================================
-   AI & Lab Automation - SPONSORS & EXHIBITORS
+   AI & Drug Development - SPONSORS & EXHIBITORS
    Bootstrap 5 Compatible | No Images
    ========================================================= */
 
