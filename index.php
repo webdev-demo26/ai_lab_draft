@@ -99,48 +99,61 @@ $meta_description = "";
 
         <div class="row g-4 justify-content-center">
 
-            <!-- Conference Chair -->
-            <div class="col-lg-6 col-md-6">
-                <div class="chair-profile-card h-100">
-                    <div class="row g-0 align-items-center h-100">
+       <!-- Conference Chair -->
+<div class="col-lg-6 col-md-6">
+    <div class="chair-profile-card h-100 chair-clickable"
+         data-bs-toggle="modal"
+         data-bs-target="#hyoJungModal"
+         role="button"
+         tabindex="0"
+         aria-label="View Prof. Hyo-Il Jung biography">
 
-                        <div class="col-md-5">
-                            <div class="chair-image-wrap">
-                                <img src="assets/img/Hyo.jpg"
-                                     alt="Prof. Hyo-Il Jung"
-                                     class="chair-image">
-                            </div>
-                        </div>
+        <div class="row g-0 align-items-center h-100">
 
-                        <div class="col-md-7">
-                            <div class="chair-content">
-                                <span class="chair-label">
-                                    <i class="bi bi-award-fill"></i>
-                                    CONFERENCE CHAIR
-                                </span>
-
-                                <h3>Prof. Hyo-Il Jung</h3>
-
-                                <div class="chair-divider"></div>
-
-                                <p class="chair-designation">
-                                    School of Mechanical Engineering
-                                </p>
-
-                                <p class="chair-institution">
-                                    Yonsei University
-                                </p>
-
-                                <span class="chair-country">
-                                    <i class="bi bi-geo-alt-fill"></i>
-                                    South Korea
-                                </span>
-                            </div>
-                        </div>
-
-                    </div>
+            <div class="col-md-5">
+                <div class="chair-image-wrap">
+                    <img src="assets/img/Hyo.jpg"
+                         alt="Prof. Hyo-Il Jung"
+                         class="chair-image">
                 </div>
             </div>
+
+            <div class="col-md-7">
+                <div class="chair-content">
+
+                    <span class="chair-label">
+                        <i class="bi bi-award-fill"></i>
+                        CONFERENCE CHAIR
+                    </span>
+
+                    <h3>Prof. Hyo-Il Jung</h3>
+
+                    <div class="chair-divider"></div>
+
+                    <p class="chair-designation">
+                        School of Mechanical Engineering
+                    </p>
+
+                    <p class="chair-institution">
+                        Yonsei University
+                    </p>
+
+                    <span class="chair-country">
+                        <i class="bi bi-geo-alt-fill"></i>
+                        South Korea
+                    </span>
+
+                    <div class="chair-view-more mt-3">
+                        <span>View Biography</span>
+                        <i class="bi bi-arrow-right"></i>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
 
             <!-- Conference Co-Chair -->
             <div class="col-lg-6 col-md-6">
@@ -770,5 +783,113 @@ $meta_description = "";
 
 
 
+<!-- Prof. Hyo-Il Jung Biography Modal -->
+<div class="modal fade" id="hyoJungModal" tabindex="-1"
+     aria-labelledby="hyoJungModalLabel" aria-hidden="true">
 
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content chair-modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title" id="hyoJungModalLabel">
+                    Conference Chair Profile
+                </h5>
+
+                <button type="button" class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+            </div>
+
+            <div class="modal-body">
+                <div class="row g-4 align-items-start">
+
+                    <!-- Profile Image -->
+                    <div class="col-md-4">
+                        <div class="chair-modal-image">
+                            <img src="assets/img/Hyo.jpg"
+                                 alt="Prof. Hyo-Il Jung"
+                                 class="img-fluid">
+                        </div>
+                    </div>
+
+                    <!-- Biography -->
+                    <div class="col-md-8">
+
+                        <span class="chair-label">
+                            <i class="bi bi-award-fill"></i>
+                            CONFERENCE CHAIR
+                        </span>
+
+                        <h3 class="chair-modal-name mt-3">
+                            Prof. Hyo-Il Jung
+                        </h3>
+
+                        <div class="chair-divider"></div>
+
+                        <div class="chair-bio-item">
+                            <h6>
+                                <i class="bi bi-mortarboard-fill"></i>
+                                Adjunct Professor
+                            </h6>
+                            <p>
+                                Department of Integrative Medicine,
+                                Yonsei University College of Medicine,
+                                Seoul, South Korea and Institute of
+                                Biotechnology and Genetic Engineering,
+                                Chulalongkorn University, Bangkok, Thailand
+                            </p>
+                        </div>
+
+                        <div class="chair-bio-item">
+                            <h6>
+                                <i class="bi bi-building"></i>
+                                Research Fellow
+                            </h6>
+                            <p>
+                                Institute of Industrial Science,
+                                The University of Tokyo, Japan
+                            </p>
+                        </div>
+
+                        <div class="chair-bio-item">
+                            <h6>
+                                <i class="bi bi-award-fill"></i>
+                                Member
+                            </h6>
+                            <p>
+                                The Korean Academy of Engineering (NAEK)
+                            </p>
+                        </div>
+
+                        <div class="chair-bio-item">
+                            <h6>
+                                <i class="bi bi-briefcase-fill"></i>
+                                CEO
+                            </h6>
+                            <p>
+                                The DABOM Corp.
+                                <br>
+                                <a href="https://www.thedabom.com"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    www.thedabom.com
+                                    <i class="bi bi-box-arrow-up-right"></i>
+                                </a>
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+                    Close
+                </button>
+            </div>
+
+        </div>
+    </div>
+</div>
 <?php include 'footer.php'; ?>

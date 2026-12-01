@@ -523,7 +523,115 @@ img {
         margin: 15px auto;
     }
 }
+/* Clickable Chair Card */
+.chair-clickable {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
 
+.chair-clickable:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(7, 21, 38, 0.13);
+}
+
+.chair-view-more {
+    color: #087dbb;
+    font-size: 13px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.chair-view-more i {
+    transition: transform 0.3s ease;
+}
+
+.chair-clickable:hover .chair-view-more i {
+    transform: translateX(5px);
+}
+
+/* Biography Modal */
+.chair-modal-content {
+    border: none;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.chair-modal-content .modal-header {
+    background: #071526;
+    color: #fff;
+    padding: 18px 25px;
+    border-bottom: none;
+}
+
+.chair-modal-content .btn-close {
+    filter: brightness(0) invert(1);
+}
+
+.chair-modal-content .modal-body {
+    padding: 30px;
+}
+
+.chair-modal-image img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 12px;
+}
+
+.chair-modal-name {
+    color: #071526;
+    font-size: 26px;
+    font-weight: 800;
+}
+
+.chair-bio-item {
+    margin-bottom: 20px;
+}
+
+.chair-bio-item h6 {
+    color: #087dbb;
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+.chair-bio-item h6 i {
+    margin-right: 7px;
+}
+
+.chair-bio-item p {
+    color: #536273;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+.chair-bio-item a {
+    color: #087dbb;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.chair-bio-item a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 767px) {
+    .chair-modal-content .modal-body {
+        padding: 20px;
+    }
+
+    .chair-modal-image img {
+        height: 280px;
+    }
+
+    .chair-modal-name {
+        font-size: 23px;
+    }
+}
 
 /* WELCOME */
 
