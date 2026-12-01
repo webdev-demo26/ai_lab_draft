@@ -155,6 +155,245 @@ $meta_description = "";
         </div>
     </div>
 
+    
+<!-- ==========================================
+     EXPLORE JAPAN SECTION
+========================================== -->
+
+<section class="explore-japan-section py-5">
+    <div class="container">
+
+        <!-- Section Heading -->
+        <div class="explore-heading text-center mb-5">
+            <span class="explore-kicker">DISCOVER THE COUNTRY</span>
+            <h2>Explore the Beauty of Japan</h2>
+            <p>
+                From vibrant cities and ancient temples to breathtaking
+                landscapes and cultural treasures, discover the
+                unforgettable destinations of Japan.
+            </p>
+            <div class="explore-heading-line"></div>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Tokyo -->
+            <div class="col-lg-4 col-md-6">
+                <div class="japan-place-card">
+                    <div class="japan-place-image">
+                        <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=900&q=85"
+                             alt="Tokyo city skyline">
+                        <span class="place-number">01</span>
+                    </div>
+                    <div class="japan-place-content">
+                        <span class="place-category">MODERN METROPOLIS</span>
+                        <h3>Tokyo</h3>
+                        <p>
+                            Experience Japan's dynamic capital, where
+                            futuristic skyscrapers, world-class shopping,
+                            traditional shrines and exciting food culture
+                            come together.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kyoto -->
+            <div class="col-lg-4 col-md-6">
+                <div class="japan-place-card">
+                    <div class="japan-place-image">
+                        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=85"
+                             alt="Traditional streets of Kyoto">
+                        <span class="place-number">02</span>
+                    </div>
+                    <div class="japan-place-content">
+                        <span class="place-category">CULTURAL HERITAGE</span>
+                        <h3>Kyoto</h3>
+                        <p>
+                            Discover Japan's cultural heart through
+                            historic temples, peaceful Zen gardens,
+                            traditional wooden streets and beautiful
+                            seasonal scenery.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Osaka -->
+            <div class="col-lg-4 col-md-6">
+                <div class="japan-place-card">
+                    <div class="japan-place-image">
+                        <img src="https://images.unsplash.com/photo-1590559899731-a382839e5549?auto=format&fit=crop&w=900&q=85"
+                             alt="Osaka city at night">
+                        <span class="place-number">03</span>
+                    </div>
+                    <div class="japan-place-content">
+                        <span class="place-category">FOOD & ENTERTAINMENT</span>
+                        <h3>Osaka</h3>
+                        <p>
+                            Enjoy a lively city famous for its street food,
+                            vibrant nightlife, impressive Osaka Castle
+                            and welcoming atmosphere.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mount Fuji -->
+            <div class="col-lg-4 col-md-6">
+                <div class="japan-place-card">
+                    <div class="japan-place-image">
+                        <img src="https://images.unsplash.com/photo-1570459027562-4a916cc6113f?auto=format&fit=crop&w=900&q=85"
+                             alt="Mount Fuji in Japan">
+                        <span class="place-number">04</span>
+                    </div>
+                    <div class="japan-place-content">
+                        <span class="place-category">NATURAL WONDER</span>
+                        <h3>Mount Fuji</h3>
+                        <p>
+                            Admire Japan's iconic mountain, renowned for
+                            its majestic volcanic silhouette, scenic lakes
+                            and spectacular views throughout the seasons.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Nara -->
+            <div class="col-lg-4 col-md-6">
+                <div class="japan-place-card">
+                    <div class="japan-place-image">
+                        <img src="https://images.unsplash.com/photo-1558862107-d49ef2a04d72?auto=format&fit=crop&w=900&q=85"
+                             alt="Nara traditional scenery">
+                        <span class="place-number">05</span>
+                    </div>
+                    <div class="japan-place-content">
+                        <span class="place-category">HISTORY & NATURE</span>
+                        <h3>Nara</h3>
+                        <p>
+                            Visit ancient temples, explore beautiful
+                            parks and encounter the famous free-roaming
+                            deer of Nara Park.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hiroshima -->
+            <div class="col-lg-4 col-md-6">
+                <div class="japan-place-card">
+                    <div class="japan-place-image">
+                        <img src="https://images.unsplash.com/photo-1590253230532-a67f6bc61c9e?auto=format&fit=crop&w=900&q=85"
+                             alt="Hiroshima Peace Memorial">
+                        <span class="place-number">06</span>
+                    </div>
+                    <div class="japan-place-content">
+                        <span class="place-category">PEACE & HERITAGE</span>
+                        <h3>Hiroshima</h3>
+                        <p>
+                            Explore a city known for its powerful history,
+                            Peace Memorial Park, moving historical landmarks
+                            and vibrant contemporary culture.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Miyajima Island -->
+            <div class="col-lg-4 col-md-6">
+                <div class="japan-place-card">
+                    <div class="japan-place-image">
+                        <img src="https://images.unsplash.com/photo-1536098561742-ca998e48cbcc?auto=format&fit=crop&w=900&q=85"
+                             alt="Miyajima Island scenery">
+                        <span class="place-number">07</span>
+                    </div>
+                    <div class="japan-place-content">
+                        <span class="place-category">ISLAND ESCAPE</span>
+                        <h3>Miyajima Island</h3>
+                        <p>
+                            Experience the beauty of Itsukushima Shrine,
+                            its iconic floating torii gate, scenic
+                            coastal landscapes and peaceful island trails.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kanazawa -->
+            <div class="col-lg-4 col-md-6">
+                <div class="japan-place-card">
+                    <div class="japan-place-image">
+                        <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=900&q=85"
+                             alt="Traditional Japanese architecture">
+                        <span class="place-number">08</span>
+                    </div>
+                    <div class="japan-place-content">
+                        <span class="place-category">ART & TRADITION</span>
+                        <h3>Kanazawa</h3>
+                        <p>
+                            Discover beautifully preserved samurai and
+                            geisha districts, traditional crafts and
+                            the celebrated Kenrokuen Garden.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Takayama -->
+            <div class="col-lg-4 col-md-6">
+                <div class="japan-place-card">
+                    <div class="japan-place-image">
+                        <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=900&q=85"
+                             alt="Traditional Japanese town">
+                        <span class="place-number">09</span>
+                    </div>
+                    <div class="japan-place-content">
+                        <span class="place-category">MOUNTAIN TOWN</span>
+                        <h3>Takayama</h3>
+                        <p>
+                            Wander through charming old streets, discover
+                            traditional wooden architecture and enjoy
+                            the atmosphere of the Japanese Alps.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Okinawa -->
+            <div class="col-lg-4 col-md-6">
+                <div class="japan-place-card">
+                    <div class="japan-place-image">
+                        <img src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=900&q=85"
+                             alt="Tropical beach in Okinawa">
+                        <span class="place-number">10</span>
+                    </div>
+                    <div class="japan-place-content">
+                        <span class="place-category">TROPICAL PARADISE</span>
+                        <h3>Okinawa</h3>
+                        <p>
+                            Relax among turquoise waters, beautiful
+                            beaches, coral reefs and the distinctive
+                            island culture of southern Japan.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Bottom Note -->
+        <div class="explore-bottom text-center mt-5">
+            <h4>Discover More of Japan</h4>
+            <p>
+                Make the most of your visit by exploring Japan's
+                remarkable cities, cultural landmarks and natural beauty.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
     <!-- Local Cuisine -->
     <div class="hk-cuisine-section">
         <div class="container">
@@ -1223,5 +1462,196 @@ $meta_description = "";
         animation-duration: .01ms !important;
     }
 }
+
+
+
+/* ==========================================
+   EXPLORE JAPAN SECTION
+========================================== */
+
+.explore-japan-section {
+    background: #f4f8fc;
+    padding: 85px 0;
+}
+
+.explore-heading {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.explore-kicker {
+    display: inline-block;
+    color: #1685c5;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.explore-heading h2 {
+    color: #09243d;
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.explore-heading p {
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.explore-heading-line {
+    width: 65px;
+    height: 4px;
+    background: #1685c5;
+    border-radius: 10px;
+    margin: 22px auto 0;
+}
+
+/* Destination Card */
+
+.japan-place-card {
+    background: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    height: 100%;
+    border: 1px solid #e7edf3;
+    box-shadow: 0 8px 25px rgba(9, 36, 61, 0.05);
+    transition: all 0.35s ease;
+}
+
+.japan-place-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 38px rgba(9, 36, 61, 0.13);
+}
+
+/* Image */
+
+.japan-place-image {
+    height: 235px;
+    position: relative;
+    overflow: hidden;
+    background: #dce6ef;
+}
+
+.japan-place-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.japan-place-card:hover .japan-place-image img {
+    transform: scale(1.08);
+}
+
+/* Image Overlay */
+
+.japan-place-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(5, 20, 36, 0.45),
+        transparent 55%
+    );
+}
+
+/* Number */
+
+.place-number {
+    position: absolute;
+    z-index: 2;
+    top: 15px;
+    left: 16px;
+    background: rgba(255, 255, 255, 0.95);
+    color: #09243d;
+    font-size: 12px;
+    font-weight: 800;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Card Content */
+
+.japan-place-content {
+    padding: 25px 24px 28px;
+}
+
+.place-category {
+    display: block;
+    color: #1685c5;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 9px;
+}
+
+.japan-place-content h3 {
+    color: #09243d;
+    font-size: 23px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.japan-place-content p {
+    color: #64748b;
+    font-size: 13.5px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* Bottom Message */
+
+.explore-bottom {
+    background: #09243d;
+    border-radius: 15px;
+    padding: 35px 20px;
+    color: #ffffff;
+}
+
+.explore-bottom h4 {
+    font-size: 23px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.explore-bottom p {
+    color: #c8d7e5;
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+/* Responsive */
+
+@media (max-width: 767px) {
+
+    .explore-japan-section {
+        padding: 60px 0;
+    }
+
+    .japan-place-image {
+        height: 220px;
+    }
+
+    .japan-place-content {
+        padding: 22px;
+    }
+
+    .japan-place-content h3 {
+        font-size: 21px;
+    }
+
+    .explore-bottom {
+        padding: 28px 18px;
+    }
+}
+
 </style>
 <?php include 'footer.php'; ?>
