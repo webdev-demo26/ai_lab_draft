@@ -355,8 +355,7 @@ $meta_description = "";
                     <p>
                         By bringing together expertise from biotechnology, pharmaceutical
                         sciences, biomedical engineering, computational research,
-                        nanomedicine, diagnostics, and laboratory automation, the AI and
-                        Drug Development Conference 2027 aims to foster interdisciplinary
+                        nanomedicine, diagnostics, and laboratory automation, the Ai and Automation in Drug Development Conference 2027 aims to foster interdisciplinary
                         knowledge exchange and scientific collaboration. The conference
                         will provide a forum to present emerging research, discuss
                         technical challenges, examine new applications, and explore how

@@ -10,7 +10,7 @@
                         <i class="fa-solid fa-atom"></i>
                     </span>
                     <span>
-                        AI and Drug Development
+                        Ai and Automation in Drug Development
                         <small>CONFERENCE 2027</small>
                     </span>
                 </a>
@@ -111,7 +111,7 @@
 
         <div class="footer-bottom">
             <span>
-                &copy; 2027 AI and Drug Development Conference. All rights reserved.
+                &copy; 2027 Ai and Automation in Drug Development Conference. All rights reserved.
             </span>
             <span>Advancing Intelligent Science and Laboratory Innovation</span>
         </div>

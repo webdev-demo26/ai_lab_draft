@@ -94,7 +94,7 @@ $meta_description = "";
         <div class="text-center mb-5">
             <span class="chair-kicker">LEADERSHIP</span>
             <h2 class="chair-heading">Conference Leadership</h2>
-            <p class="text-muted">AI and Drug Development Conference 2027</p>
+            <p class="text-muted">Ai and Automation in Drug Development Conference 2027</p>
         </div>
 
         <div class="row g-4 justify-content-center">
@@ -196,7 +196,7 @@ $meta_description = "";
         <div class="text-center mb-5">
             <span class="chair-kicker">COMMITTEE</span>
             <!-- <h2 class="chair-heading">Conference Leadership</h2> -->
-            <p class="text-muted">AI and Drug Development Conference 2027</p>
+            <p class="text-muted">Ai and Automation in Drug Development Conference 2027</p>
         </div>
 
         <div class="row g-4 justify-content-center">
@@ -285,11 +285,11 @@ $meta_description = "";
                     <div class="section-kicker">Welcome Note</div>
 
                     <h2 class="section-heading">
-                        Welcome to the AI and Drug Development Conference 2027
+                        Welcome to the Ai and Automation in Drug Development Conference 2027
                     </h2>
 
                     <p>
-                        We are pleased to present the <strong>AI and Drug Development
+                        We are pleased to present the <strong>Ai and Automation in Drug Development
                             Conference 2027</strong>, an international scientific meeting
                         bringing together researchers, scientists, engineers,
                         biotechnology professionals, pharmaceutical experts, and
@@ -345,7 +345,7 @@ $meta_description = "";
             <div class="col-lg-8">
                 <div class="section-kicker">Why Attend</div>
                 <h2 class="section-heading">
-                    Why Attend the AI and Drug Development Conference?
+                    Why Attend the Ai and Automation in Drug Development Conference?
                 </h2>
                 <p class="section-lead mb-0">
                     Explore new technologies, exchange technical knowledge,
