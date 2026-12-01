@@ -180,11 +180,11 @@ $meta_description = "";
                                 <div class="chair-divider"></div>
 
                                 <p class="chair-designation">
-                                    Faculty of Engineering
+                                    Faculty of Engineering <br>  Department of Mechanical and Control Engineering
                                 </p>
 
                                 <p class="chair-institution">
-                                    Department of Mechanical and Control Engineering
+                                   Kyushu Institute of Technology
                                 </p>
 
                                 <span class="chair-country">
